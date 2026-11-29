@@ -58,6 +58,7 @@ npm run dev
 - `npm run build` — production build to `dist/`.
 - `npm run preview` — preview the production build locally.
 - `npm run lint` — run ESLint.
+- `npm test` — run the tests (Vitest + React Testing Library).
 
 ## Demo limitations
 
